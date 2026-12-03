@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swatch sheet: examples/brand-palette.json</title>
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --bg: #ffffff; --line: #d0d0d5; --err: #b3261e; --warn: #8a5300; }
+@media (prefers-color-scheme: dark) { :root { --fg: #ececf0; --bg: #17171a; --line: #3a3a40; --err: #f07a70; --warn: #e0a040; } }
+body { font: 15px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); margin: 0 auto; max-width: 1100px; padding: 16px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; margin-bottom: 24px; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.swatch { display: inline-block; width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 4px; vertical-align: middle; margin-right: 4px; }
+.pair { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+td.error { outline: 3px solid var(--err); outline-offset: -3px; color: var(--err); }
+td.warning { outline: 3px dashed var(--warn); outline-offset: -3px; color: var(--warn); }
+</style>
+</head>
+<body>
+<h1>Swatch sheet: examples/brand-palette.json</h1>
+<p>Threshold: ΔE2000 below 10.0. Errors: 1. Warnings: 0.
+Flagged cells are outlined (solid for errors, dashed for warnings).</p>
+<h2>Declared pairs</h2>
+<div class="scroll"><table>
+<thead><tr><th>Pair</th><th>Normal vision</th><th>Protanopia</th><th>Deuteranopia</th><th>Tritanopia</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>status.success</code> vs <code>status.error</code></th><td class="ok"><div class="pair"><span class="swatch" style="background:#1a7f37" role="img" aria-label="#1a7f37"></span><code>#1a7f37</code><span class="swatch" style="background:#c62828" role="img" aria-label="#c62828"></span><code>#c62828</code></div>ΔE 65.52</td><td class="ok"><div class="pair"><span class="swatch" style="background:#807330" role="img" aria-label="#807330"></span><code>#807330</code><span class="swatch" style="background:#5b5226" role="img" aria-label="#5b5226"></span><code>#5b5226</code></div>ΔE 13.19</td><td class="error"><div class="pair"><span class="swatch" style="background:#756b3d" role="img" aria-label="#756b3d"></span><code>#756b3d</code><span class="swatch" style="background:#817420" role="img" aria-label="#817420"></span><code>#817420</code></div>ΔE 7.55 (error)</td><td class="ok"><div class="pair"><span class="swatch" style="background:#007c6f" role="img" aria-label="#007c6f"></span><code>#007c6f</code><span class="swatch" style="background:#da002b" role="img" aria-label="#da002b"></span><code>#da002b</code></div>ΔE 60.70</td></tr>
+<tr><th scope="row"><code>brand.primary</code> vs <code>status.success</code></th><td class="ok"><div class="pair"><span class="swatch" style="background:#0b5fff" role="img" aria-label="#0b5fff"></span><code>#0b5fff</code><span class="swatch" style="background:#1a7f37" role="img" aria-label="#1a7f37"></span><code>#1a7f37</code></div>ΔE 54.05</td><td class="ok"><div class="pair"><span class="swatch" style="background:#0079ff" role="img" aria-label="#0079ff"></span><code>#0079ff</code><span class="swatch" style="background:#807330" role="img" aria-label="#807330"></span><code>#807330</code></div>ΔE 56.36</td><td class="ok"><div class="pair"><span class="swatch" style="background:#0063fc" role="img" aria-label="#0063fc"></span><code>#0063fc</code><span class="swatch" style="background:#756b3d" role="img" aria-label="#756b3d"></span><code>#756b3d</code></div>ΔE 54.06</td><td class="ok"><div class="pair"><span class="swatch" style="background:#008aa6" role="img" aria-label="#008aa6"></span><code>#008aa6</code><span class="swatch" style="background:#007c6f" role="img" aria-label="#007c6f"></span><code>#007c6f</code></div>ΔE 17.88</td></tr>
+<tr><th scope="row"><code>neutral.text</code> vs <code>neutral.bg</code></th><td class="ok"><div class="pair"><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></div>ΔE 80.93</td><td class="ok"><div class="pair"><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></div>ΔE 80.93</td><td class="ok"><div class="pair"><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></div>ΔE 80.93</td><td class="ok"><div class="pair"><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></div>ΔE 80.93</td></tr>
+</tbody>
+</table></div>
+<h2>Tokens</h2>
+<div class="scroll"><table>
+<thead><tr><th>Token</th><th>Normal vision</th><th>Protanopia</th><th>Deuteranopia</th><th>Tritanopia</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>status.success</code></th><td><span class="swatch" style="background:#1a7f37" role="img" aria-label="#1a7f37"></span><code>#1a7f37</code></td><td><span class="swatch" style="background:#807330" role="img" aria-label="#807330"></span><code>#807330</code></td><td><span class="swatch" style="background:#756b3d" role="img" aria-label="#756b3d"></span><code>#756b3d</code></td><td><span class="swatch" style="background:#007c6f" role="img" aria-label="#007c6f"></span><code>#007c6f</code></td></tr>
+<tr><th scope="row"><code>status.error</code></th><td><span class="swatch" style="background:#c62828" role="img" aria-label="#c62828"></span><code>#c62828</code></td><td><span class="swatch" style="background:#5b5226" role="img" aria-label="#5b5226"></span><code>#5b5226</code></td><td><span class="swatch" style="background:#817420" role="img" aria-label="#817420"></span><code>#817420</code></td><td><span class="swatch" style="background:#da002b" role="img" aria-label="#da002b"></span><code>#da002b</code></td></tr>
+<tr><th scope="row"><code>status.warning</code></th><td><span class="swatch" style="background:#b26a00" role="img" aria-label="#b26a00"></span><code>#b26a00</code></td><td><span class="swatch" style="background:#817100" role="img" aria-label="#817100"></span><code>#817100</code></td><td><span class="swatch" style="background:#928203" role="img" aria-label="#928203"></span><code>#928203</code></td><td><span class="swatch" style="background:#c3595a" role="img" aria-label="#c3595a"></span><code>#c3595a</code></td></tr>
+<tr><th scope="row"><code>brand.primary</code></th><td><span class="swatch" style="background:#0b5fff" role="img" aria-label="#0b5fff"></span><code>#0b5fff</code></td><td><span class="swatch" style="background:#0079ff" role="img" aria-label="#0079ff"></span><code>#0079ff</code></td><td><span class="swatch" style="background:#0063fc" role="img" aria-label="#0063fc"></span><code>#0063fc</code></td><td><span class="swatch" style="background:#008aa6" role="img" aria-label="#008aa6"></span><code>#008aa6</code></td></tr>
+<tr><th scope="row"><code>brand.accent</code></th><td><span class="swatch" style="background:#c62828" role="img" aria-label="#c62828"></span><code>#c62828</code></td><td><span class="swatch" style="background:#5b5226" role="img" aria-label="#5b5226"></span><code>#5b5226</code></td><td><span class="swatch" style="background:#817420" role="img" aria-label="#817420"></span><code>#817420</code></td><td><span class="swatch" style="background:#da002b" role="img" aria-label="#da002b"></span><code>#da002b</code></td></tr>
+<tr><th scope="row"><code>neutral.text</code></th><td><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code></td><td><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code></td><td><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code></td><td><span class="swatch" style="background:#212121" role="img" aria-label="#212121"></span><code>#212121</code></td></tr>
+<tr><th scope="row"><code>neutral.bg</code></th><td><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></td><td><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></td><td><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></td><td><span class="swatch" style="background:#ffffff" role="img" aria-label="#ffffff"></span><code>#ffffff</code></td></tr>
+</tbody>
+</table></div>
+<p><em>Local palette files only; an automated aid that complements, not replaces, manual and assistive-technology testing. Simulations use Machado et al. (2009) at full severity.</em></p>
+</body>
+</html>

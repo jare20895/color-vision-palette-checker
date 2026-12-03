@@ -1,0 +1,9 @@
+{
+  "tokens": {
+    "blue": "#0072b2",
+    "orange": "#e69f00",
+    "black": "#000000",
+    "white": "#ffffff"
+  },
+  "pairs": [["blue", "orange"], ["black", "white"]]
+}

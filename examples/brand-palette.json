@@ -1,0 +1,16 @@
+{
+  "tokens": {
+    "status.success": "#1a7f37",
+    "status.error": "#c62828",
+    "status.warning": "#b26a00",
+    "brand.primary": "#0b5fff",
+    "brand.accent": "{status.error}",
+    "neutral.text": "rgb(33, 33, 33)",
+    "neutral.bg": "#ffffff"
+  },
+  "pairs": [
+    ["status.success", "status.error"],
+    ["brand.primary", "status.success"],
+    ["neutral.text", "neutral.bg"]
+  ]
+}
